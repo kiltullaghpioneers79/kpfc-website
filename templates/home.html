@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Kiltullagh Pioneers AFC</title>
+    <link rel="stylesheet" href="/static/main.css">
+</head>
+<body>
+    <h1>Kiltullagh Pioneers AFC</h1>
+    <h2>Teams</h2>
+    <ul>
+        {% for team in teams %}
+            <li>{{ team.name }} ({{ team.age_group }})</li>
+        {% empty %}
+            <li>No teams added yet.</li>
+        {% endfor %}
+    </ul>
+</body>
+</html>
